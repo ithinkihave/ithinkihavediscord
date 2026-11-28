@@ -6,7 +6,8 @@ export type CommandName =
 	| "damnnnnn"
 	| "emoji-war"
 	| "version"
-	| "eyescan";
+	| "eyescan"
+	| "wordlehint";
 
 export type NamedChatInputCommandInteraction<Name extends CommandName> =
 	ChatInputCommandInteraction & { commandName: Name };

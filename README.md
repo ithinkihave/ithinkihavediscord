@@ -1,28 +1,34 @@
-# WARNING: SLOP AHEAD
+# ⚠️ Beware, slop lieth ahead
 
 # ithinkihave 🤔
 
-> **Hark! 🚀 'Tis a most disruptive instrument of community engagement 🤖, wrought of AI-driven conversational sorcery and next-generation moderation pipelines 🛡️.**
+> Hark! 📯 ’Tis a Discord bot 🤖 for the “i think i have” server. It keepeth watch o’er channels 🛡️, answereth the odd missive 💌, and summoneth memes at thy bidding 🖼️.
 
-A most high-impact Discord bot 🤖 doth deliver measurable value 📈 unto the "i think i have" server 🖥️. It doth synergize community moderation 🛡️, organic jest reactions ♟️, and best-in-class image-generating slash commands 🖼️ into a single, scalable solution most grand 💼.
+## Slash commands 🕹️
 
-## Core value proposition 💎
+### `/emoji-war` ⚔️
 
-- **Server brand management 🏷️** — doth dynamically rename the server 🖥️ when a missive matches the "i think i have..." pattern 📝, driving brand awareness across the realm 📈.
-- **Bilingual truth-validation pipeline ❓** — doth reply to "is this true?" style missives in both the English tongue and the Chinese 🇨🇳, maximising cross-market reach 'cross the globe 🌐.
-- **Content compliance engine 🗑️** — doth strike down non-Chinese or suspicious ASCII-art-style missives 🚨 in the dedicated Chinese channel 🇨🇳, ensuring regulatory alignment most righteous ✅.
-- **Sentiment-optimised community health 😊** — doth enforce positive-sentiment KPIs 📊 in one high-value channel most precious 💎.
-- **Keyword-triggered engagement 📢** — doth proactively reply to keyword matches 🔑 such as `guh`, boosting interaction metrics most gloriously 📈.
-- **Gamified reaction framework ♟️** — doth randomly bestow chess-themed custom emoji 🎲 to drive daily active user growth most vigorously 🚀.
-- **Visual content generation suite 🖼️** — the `/gpa` 📊 and `/glup` 💬 slash commands doth render text upon meme templates 🎨, unlocking viral content opportunities most bountiful 🔥.
+Name at least two emoji in `emojis`, with a space betwixt each. The bot doth play out their skirmish upon an 8 × 8 board 🎲 and proclaim the victor 🏆.
 
-## Product roadmap & commands 🕹️
+### `/version` 📜
+
+Ask what build holdeth court 🏰, and the bot doth give thee its Git commit count and a link to the short commit hash 🔗.
+
+### `/eyescan` 👀
+
+Offer an image, GIF, or video in `media` 🖼️ to try it before posting in the eyes channel. Should the scanner spy 👀, it returneth the matching frame with a box about the eyes and the match score 🎯.
+
+### `/damnnnnn` 🐦
+
+Give the damn bird its `caption` 📝. Bring an `image` if thou wilt cover the bird’s body 🖼️. The bot doth scale it to fit and keepeth its proportions. Should thy image be animated, it useth the first frame 🎞️.
+
+```text
+/damnnnnn caption: SATURATION!!! image: saturation.png
+```
 
 ### `/gpa` 📊
 
-A high-ROI 💰 command that doth render the provided text upon the GPA template image 🖼️ and returneth a single-frame GIF 🎞️, optimising shareability metrics most admirably 📈.
-
-Example:
+Give the bot thy `text` and it doth set it upon the GPA template 🖼️, returning a single-frame GIF 🎞️.
 
 ```text
 /gpa text: NaN
@@ -30,11 +36,15 @@ Example:
 
 ![The GPA template with a GPA of NaN](img/gpa-nan.gif)
 
+### `/wordlehint` 🐴
+
+Ask for a Wordle hint and the bot doth draw a horse GIF by lot 🎲, bearing the caption `wordle hint: horse` 📜. It sendeth the same kind of hint in reply to each new missive from the Wordle bot (`1211781489931452447`) 💌.
+
+The stable holdeth 102 GIFs 🎞️ from [Tenor](https://tenor.com/search/horse-gifs). Should a GIF fail to load or take its caption, the bot draweth from three bundled clips instead 🐎. Those clips bear the hint as attachment text. Their sources are [gallop](https://commons.wikimedia.org/wiki/File:Muybridge_horse_gallop_animated.gif), [racehorse](https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated_184px.gif), and [Yodalr’s rotoscope](https://commons.wikimedia.org/wiki/File:Horse_gif.gif) 📚.
+
 ### `/glup` 💬
 
-An end-to-end meme-generation solution 💡 that doth render wrapped text 📝 into the glup speech bubble 💬. A custom image template 🖼️ may optionally be injected 💉 to personalise the content pipeline most finely 🎨.
-
-Example:
+Set down thy `text` 📝 and the bot doth wrap it within the glup speech bubble 💬. Bring thine own template as `image` if thou wilt 🖼️.
 
 ```text
 /glup text: (λx.+x1)4→+ 4 1
@@ -42,158 +52,98 @@ Example:
 
 ![The glup template with a lambda expression as text](img/glup-lambda.gif)
 
-### `/damnnnnn`
-
-Adds a required caption to the damn bird meme. Upload an optional `image` to place over the bird's body. It scales to fit while keeping its aspect ratio. Animated uploads use the first frame.
-
-```text
-/damnnnnn caption: SATURATION!!! image: saturation.png
-```
-
 ## Automated message behaviours 💌
 
-### 🏷️ Server rename — brand-identity module
+### 🏷️ A new name for the realm
 
-Shouldst a missive commence with one of these high-intent patterns 📝, the bot doth execute a server-rename action 🏷️ to keep brand identity agile and most responsive 🚀:
+Should a missive begin with `i think i have`, `我想我有`, or `我觉得我有` 📝, the bot giveth the configured server the whole missive as its name, in lowercase. It doth the same for a missive beginning with `i think`, `我想`, or `我觉得` if the word `austin` appeareth therein 🏰.
 
-- `i think i have ...`
-- `我想我有 ...`
-- `我觉得我有 ...`
-- `i think ... austin`
-- `我想 ... austin`
-- `我觉得 ... austin`
+### 🎭 Nicknames bestowed
 
-### ✅ Truth replies — fact-verification service
+When a guild missive matcheth a rule in `config.nicknameChanges`, the bot doth give the chosen member the trimmed text as their nickname 🪪. The first matching rule hath precedence, so `0xse` followeth the `0x` rule. Names longer than 32 characters are passed over 📏. The bot marketh success with ✅ and failure with ❌.
 
-The bot 🤖 doth deliver real-time ⚡ fact-validation responses to high-signal missives including:
+### ✅ Questions of truth
 
-- `is this true?`
-- `is it real`
-- `这是真的吗`
-- `真的假的`
+Ask `is this true?`, `is it real`, `这是真的吗`, or `真的假的` ❓ and the bot doth cast lots for a true or false reply 🎲. In the restricted guild, such replies are reserved for `is-this-true` and its threads 📍.
 
-In one restricted guild 🔒, this vertical doth only activate inside the `is-this-true` channel 📍 to maintain scoped service-level agreements most honourable 🤝.
+### 🇨🇳 The Chinese channel
 
-### 🇨🇳 Chinese-only channel — compliance & governance module
+The bot doth cast out attachments 📎 and missives with characters beyond Han script, permitted punctuation, spaces, and Discord user or role mentions 📋. Text must meet the Han-character ratio and pass checks for ASCII-art patterns and repeated characters 🗑️. Sticker-only posts may pass 🏷️.
 
-In the configured Chinese channel 🇨🇳, the bot doth enforce a zero-tolerance content-governance policy 🗑️, removing missives 🚨 that:
+### 😊 The happy channel
 
-- contain non-Chinese characters 🚫 outside a small approved allowlist 📋
-- contain attachments 📎 outside the accepted content taxonomy 🗂️
-- fail the Han-character ratio quality threshold 📉
-- exhibit ASCII-art or repeated-character spam patterns 🤖 most indicative of low-value content 🗑️
+Here `natural` doth score each missive for English sentiment 🌿. A score below `0.2` consigneth the missive to the bin 🗑️. A score of `0.2` or higher earneth the configured happy reaction 🎉.
 
-### 😊 Happy channel — sentiment analytics platform
+### 👀 The eyes channel
 
-In the configured "happy" channel 😊, all missives are passed through an AI-powered 🤖 `natural` sentiment-scoring pipeline 📊:
+The bot keepeth watch in the channel named by `config.channels.eyesChannelId`, or in channels named `eyes` or `👀` when that setting is empty 🏰. It doth seek 👀 by matching templates at several scales in supported images, GIFs, videos, stickers, and media embeds 🔍.
 
-- missives of positive sentiment doth receive a 👍 reaction, reinforcing healthy community behaviours most wholesome 🌱
-- missives scoring below `0.2` are removed 🗑️ to safeguard the channel's net-promoter score most zealously 📊
+- 👀 A missive whose media passeth muster earneth an 👀 reaction.
+- 🔥 Should its media lack the eyes, the bot rendereth a likeness of the missive with avatar, name, and role colour. It posteth the likeness meeting its end, deleteth the original, and anon deleteth the animation.
+- 🎭 Fortune chooseth the effect, never the same twice running. **Burn** 🔥 consumeth it in flame, **dust** 🌬️ scattereth it to the wind, **melt** 🫠 giveth it a 1993-style screen wipe, **crt** 📺 snuffeth it out like an old telly, and **black hole** 🕳️ draweth it past the event horizon.
+- 💬 Text-only missives must bear 👀, an eye-themed custom emoji, or an eye-themed sticker. Pins, joins, and other system notices are spared 🔔. Set `config.eyes.filterTextMessages` to `false` to scan media alone.
+- 🎞️ The scanner sampleth up to five frames of animated media, including animated WebP and APNG. It spareth the missive if busy or if the media cannot be fetched or decoded. Downloads come from Discord or another approved media host and are capped at 50 MiB 📦.
+- ⚙️ The effects ship as animated WebP. Set `config.eyes.effectFormat` to `gif` should thy client have need of it 🎞️.
 
-### Eyes channel — visual compliance & offboarding experience
+Grant the bot **Manage Messages**, **Attach Files**, and **Read Message History** in this channel 📜. Set `ffmpeg` upon the host for scanning and effects 🛠️. The CapRover image provideth it and the Noto fonts used to render missives.
 
-In the 👀 channel (by configured ID, else any channel named `eyes` or `👀`), every image, gif, video, sticker and tenor-style link embed is passed through our proprietary 👀-detection engine, a multi-scale template-matching pipeline most discerning:
+### 🎲 Keywords, slang, and chance
 
-- missives found to contain 👀 doth receive a 👀 reaction, recognising best-practice ocular alignment
-- missives found wanting are **incinerated**: the bot doth render a faithful likeness of the offending missive (avatar, name, role colour and all), posteth an animation of said likeness meeting its end, deleteth the original, and anon deleteth the animation too, leaving no trace most tidy. Fate doth choose the manner of departure, never the same twice running:
-    - **burn**: consumed by a ragged front of flame, embers and all
-    - **dust**: crumbled to flakes upon the wind, as by a certain snap of the fingers
-    - **melt**: rent asunder in the manner of a certain 1993 screen wipe
-    - **crt**: switched off like a cathode-ray telly of yore
-    - **black hole**: drawn past the event horizon
-- text-only missives are held to the 👀 standard as well: those without a 👀 (or an eye-themed custom emoji or sticker) are likewise incinerated, whilst pins, joins and other system notices are spared; set `config.eyes.filterTextMessages` to `false` to police media alone
-- animated media is sampled at up to five frames, including animated WebP and APNG
-- the missive is spared if the scanner is busy or the media cannot be downloaded or decoded. Downloads use Discord’s media proxy or approved media hosts and have a 50 MiB limit
-- the animations ship as animated WebP, a third the weight of GIF; set `config.eyes.effectFormat` to `gif` should any client prove obstinate
+- 🔑 A missive containing `guh` summoneth a GIF.
+- 📚 Ask what a known abbreviation meaneth and the bot doth answer. Use its full phrase and it may reply with the shorter form.
+- ♟️ For a missive that reacheth the random-event handler, the bot casteth separate lots for a configured reaction and a marketplace-style reply. Each hath a one-in-a-hundred chance 🎲.
 
-The `/eyescan` command doth let the cautious test their media beforehand, replying with the frame wherein the 👀 was found, boxed and scored.
+## The tools of the trade 🛠️
 
-The bot requireth the **Manage Messages**, **Attach Files** and **Read Message History** permissions in that channel, and `ffmpeg` upon the host (the CapRover image doth install it, along with Noto fonts for rendering likenesses most true).
+| Tool          | Its charge                                                      |
+| ------------- | --------------------------------------------------------------- |
+| Node.js 22 🟢 | Runneth the bot.                                                |
+| discord.js 💬 | Speaketh with Discord.                                          |
+| sharp 🖼️      | Rendereth images and GIFs.                                      |
+| natural 🌿    | Scoreth the sentiment of missives.                              |
+| ffmpeg 🎞️     | Decodeth animated media and rendereth the eyes-channel effects. |
 
-## Technology stack 🛠️
+## Bring the bot to life ⚙️
 
-Our lean, cloud-native 🌐 technology stack is optimised for rapid iteration ⚡ and low operational overhead most efficient 💰:
+### 1. Gather thy dependencies 📦
 
-| Technology        | Role             | Value                                                      |
-| ----------------- | ---------------- | ---------------------------------------------------------- |
-| Node.js `v22+` 🟢 | Runtime          | Industry-standard, high-throughput execution environment   |
-| discord.js 💬     | Platform SDK     | Direct integration with the Discord API surface            |
-| sharp 🖼️          | Image processing | Best-in-class performance for GIF/PNG generation pipelines |
-| natural 🌿        | NLP engine       | Powers the sentiment-analysis and keyword-matching modules |
-
-## Onboarding & go-to-market setup ⚙️
-
-### 1. Dependency acquisition 📦
-
-Prithee, leverage `npm` 📦 to onboard all required packages into thy local environment 💻:
+With Node.js 22 to hand, run the following in the repository 🛠️.
 
 ```bash
 npm install
 ```
 
-### 2. Environment configuration 🔐
+### 2. Provision thy token 🔐
 
-Thou must provision a `.env` file 📄 with thy deployment credentials 🔑 to activate the authentication layer 🔐:
+Put thy Discord bot token in `.env` and keep it close 🔑. Enable the **Message Content** and **Server Members** intents for thy bot in the Discord Developer Portal 📜.
 
 ```env
 TOKEN=your_discord_bot_token
-COMMAND_GUILD_ID=your_test_or_target_guild_id
 ```
 
-Strategic notes 📝:
-
-- `TOKEN` is a required 🔑 credential — the core authentication asset most vital 🛡️ for all API calls.
-- `COMMAND_GUILD_ID` is an optional 🎯 parameter. If omitted ➡️, the platform doth fall back to the built-in server ID 🖥️, enabling zero-friction deployment most swift 🚀.
-
-### 3. Launch 🚀
-
-Execute the following ▶️ to bring the platform live and flourishing 🚀:
+### 3. Bring it forth 🚀
 
 ```bash
 npm start
 ```
 
-Upon successful initialisation ✅, the bot 🤖 doth auto-register its slash commands globally.
+When the bot cometh online, it registereth its slash commands globally with Discord 🕹️.
 
-## Quality assurance & test coverage 🧪
+## Put it to the proof 🧪
 
-Our rigorous QA pipeline 🔬 doth ensure production-grade reliability most steadfast 💪. Execute the full test suite ▶️ with:
+Run the tests to try the message rules, emoji battles, image rendering, and eyes scanner 🔍.
 
 ```bash
 npm test
 ```
 
-Current test coverage 📋 doth span all core business-logic modules 🏗️:
+For tests, formatting, type checking, and lint in one charge 🛠️, run `npm run checkall`. To include the full set of eyes media fixtures 🎞️, run `npm run test:full`.
 
-- 🔍 truth-question matching — doth validate the fact-verification service ✅
-- 🇨🇳 Chinese-channel filtering rules — doth ensure compliance-engine correctness ⚖️
-- 🔑 keyword matching — doth confirm engagement-trigger accuracy 🎯
-- 🏷️ server rename matching — doth verify brand-management logic 🏗️
-- 😊 sentiment analysis — doth stress-test the sentiment-scoring pipeline 📊
-- 🖼️ image text layout helpers — doth guarantee visual-content generation fidelity 🎨
+## Fit it to thy realm ⚙️
 
-## Configuration & customisation notes 📝
+The bot hath guild, channel, role, and custom emoji IDs in its source 🆔. For a new server, review [`config.ts`](config.ts), [`index.ts`](index.ts), and the modules in [`lib/`](lib/) 🔍. Shared settings dwell in [`config.ts`](config.ts), larger datasets in [`config/`](config/), and image templates in [`img/`](img/) 🗂️.
 
-This platform is currently optimised 🎯 for a single strategic Discord deployment most focused 🖥️. Several values representing key business configuration ⚙️ are hard-coded in the source 💻, including:
+## From branch to release 🌿
 
-- guild IDs 🆔 — top-level organisational unit identifiers of the realm 🏢
-- channel IDs 🆔 — per-channel product surface identifiers most precise 📍
-- role IDs 🎭 — access-control and permissions configuration most guarded 🔒
-- custom emoji IDs 😄 — brand asset references most cherished 🎨
-- template images 🖼️ — visual content IP most prized 💡
-
-To onboard this solution 💼 into a new server environment most noble 🔧, thou shouldst commence with a thorough audit 🔍 of [index.ts](index.ts) and the service modules in [lib](/lib) 📁.
-
-## Developer workflow 🛠️
-
-### 🌿 Feature development — contribution pipeline
-
-Thou shouldst create a feature branch off `dev` most diligently 🔀, then open a pull request 📬 to merge it back into `dev`, driving iterative product velocity most admirably 🚀.
-
-### 🚀 Release management — go-live protocol
-
-To mint a release most grand 🎉, thou shouldst create a release candidate branch off `dev` ending in `-rc` 🏷️, then open a pull request 📬 to merge it into `main`, activating the production deployment pipeline most gloriously ✅.
-
-### ⚙️ Configuration architecture — settings governance
-
-Configuration doth reside in `config.ts` 📄 for broad cross-cutting settings leveraged across many modules 🔧, and `config/*/*.(json|ts)` 🗂️ for storing large, expanding data assets of the realm most precious 💎.
+- 🔀 For a feature, branch from `dev` and open thy pull request back into `dev`.
+- 🚀 For a release, branch from `dev` with a name ending in `-rc` and open thy pull request into `main`. A push to `main` doth trigger the CapRover deployment 📦.
