@@ -4,6 +4,7 @@ export type CommandName =
 	| "gpa"
 	| "glup"
 	| "damnnnnn"
+	| "raptv"
 	| "emoji-war"
 	| "version"
 	| "eyescan";

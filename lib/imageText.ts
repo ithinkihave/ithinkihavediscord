@@ -580,7 +580,7 @@ function estimateCharacterWidth(character: string, fontSize: number): number {
 	return fontSize * 0.55;
 }
 
-function escapeXml(text: string): string {
+export function escapeXml(text: string): string {
 	return String(text ?? "")
 		.replaceAll("&", "&amp;")
 		.replaceAll("<", "&lt;")

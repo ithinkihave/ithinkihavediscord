@@ -46,6 +46,14 @@ Set down thy `text` 📝 and the bot doth wrap it within the glup speech bubble 
 
 ![The glup template with a lambda expression as text](img/glup-lambda.gif)
 
+### `/raptv` 🗞️
+
+Bring forth an image 🖼️ and a headline 📣, and the bot 🤖 doth fashion them into a square news card. Thou mayest add a subtitle 📝 as the occasion demands.
+
+Name the words or phrases thou wouldst highlight in `orange` 🍊, giving each a comma between it and the next. The bot heedeth the words themselves, overlooking letter case and surrounding punctuation. Shouldst thou leave `orange` blank, the bot casteth lots 🎲 to choose the highlights.
+
+![A /raptv news card with the headline Bot Casteth Lots for Orange Words](img/raptv-preview.png)
+
 ## Automated message behaviours 💌
 
 ### 🏷️ A new name for the realm
