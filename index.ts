@@ -20,6 +20,11 @@ import {
 	handleDamnBirdCommand,
 } from "./lib/damnBird.ts";
 import {
+	RAPTV_COMMAND_NAME,
+	handleRaptvCommand,
+	raptvCommandData,
+} from "./lib/raptv.ts";
+import {
 	handleMessage,
 	hydrateMessage,
 	shouldIgnoreMessage,
@@ -50,6 +55,7 @@ const commandHandlers = new Map<CommandName, CommandHandler>([
 	[GPA_COMMAND_NAME, handleGpaCommand as CommandHandler],
 	[GLUP_COMMAND_NAME, handleGlupCommand as CommandHandler],
 	[DAMN_BIRD_COMMAND_NAME, handleDamnBirdCommand as CommandHandler],
+	[RAPTV_COMMAND_NAME, handleRaptvCommand as CommandHandler],
 	[EMOJI_WAR_COMMAND_NAME, handleEmojiWarCommand as CommandHandler],
 	[VERSION_COMMAND_NAME, handleVersionCommand as CommandHandler],
 	[EYESCAN_COMMAND_NAME, handleEyescanCommand as CommandHandler],
@@ -150,6 +156,7 @@ async function registerSlashCommands<Ready extends boolean = boolean>(
 		gpaCommandData,
 		glupCommandData,
 		damnBirdCommandData,
+		raptvCommandData,
 		emojiWarCommandData,
 		versionCommandData,
 		eyescanCommandData,
