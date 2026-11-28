@@ -48,9 +48,9 @@ Set down thy `text` 📝 and the bot doth wrap it within the glup speech bubble 
 
 ### `/raptv` 🗞️
 
-Bring forth an image 🖼️ and a headline 📣, and the bot 🤖 doth fashion them into a square news card. Thou mayest add a subtitle 📝 as the occasion demands.
+Bring forth an `image` 🖼️ and a `headline` 📣, and the bot doth fashion a 1,080 × 1,080 news card as a PNG. Add a `subtitle` 📜 if thou wilt.
 
-Name the words or phrases thou wouldst highlight in `orange` 🍊, giving each a comma between it and the next. The bot heedeth the words themselves, overlooking letter case and surrounding punctuation. Shouldst thou leave `orange` blank, the bot casteth lots 🎲 to choose the highlights.
+Set down the headline words or phrases thou wouldst highlight in `orange` 🍊, with a comma betwixt each entry. Every entry must appear in thy headline. The bot heedeth the words themselves, overlooking letter case and surrounding punctuation 🔍. Leave `orange` blank and it casteth lots for the highlights 🎲.
 
 ![A /raptv news card with the headline Bot Casteth Lots for Orange Words](img/raptv-preview.png)
 
