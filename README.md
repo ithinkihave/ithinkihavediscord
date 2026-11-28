@@ -36,6 +36,12 @@ Give the bot thy `text` and it doth set it upon the GPA template 🖼️, return
 
 ![The GPA template with a GPA of NaN](img/gpa-nan.gif)
 
+### `/wordlehint` 🐴
+
+Ask for a Wordle hint and the bot doth draw a horse GIF by lot 🎲, bearing the caption `wordle hint: horse` 📜. It sendeth the same kind of hint in reply to each new missive from the Wordle bot (`1211781489931452447`) 💌.
+
+The stable holdeth 102 GIFs 🎞️ from [Tenor](https://tenor.com/search/horse-gifs). Should a GIF fail to load or take its caption, the bot draweth from three bundled clips instead 🐎. Those clips bear the hint as attachment text. Their sources are [gallop](https://commons.wikimedia.org/wiki/File:Muybridge_horse_gallop_animated.gif), [racehorse](https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated_184px.gif), and [Yodalr’s rotoscope](https://commons.wikimedia.org/wiki/File:Horse_gif.gif) 📚.
+
 ### `/glup` 💬
 
 Set down thy `text` 📝 and the bot doth wrap it within the glup speech bubble 💬. Bring thine own template as `image` if thou wilt 🖼️.
@@ -45,12 +51,6 @@ Set down thy `text` 📝 and the bot doth wrap it within the glup speech bubble 
 ```
 
 ![The glup template with a lambda expression as text](img/glup-lambda.gif)
-
-### `/wordlehint` 🐴
-
-Sends a random horse GIF captioned `wordle hint: horse`. The bot also replies with a hint whenever Wordle bot (`1211781489931452447`) posts a new message.
-
-The pool contains 102 GIFs from [Tenor](https://tenor.com/search/horse-gifs). If a clip fails to load or render, the bot uses one of three bundled GIFs from Wikimedia Commons. [Gallop](https://commons.wikimedia.org/wiki/File:Muybridge_horse_gallop_animated.gif), [racehorse](https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated_184px.gif), [rotoscope by Yodalr](https://commons.wikimedia.org/wiki/File:Horse_gif.gif).
 
 ## Automated message behaviours 💌
 
